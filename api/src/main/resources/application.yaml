@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: stlpath-api
+
+  webflux:
+    base-path: ${API_BASE_PATH:/api}
+
+server:
+  port: ${API_PORT:8080}
